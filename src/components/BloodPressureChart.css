@@ -1,0 +1,100 @@
+.blood-pressure-chart {
+  background: linear-gradient(135deg, #F4F0FE 0%, #F4F0FE 100%);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.chart-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.chart-period {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.chart-content {
+  display: flex;
+  gap: 32px;
+}
+
+.chart-container {
+  flex: 1;
+  height: 220px;
+}
+
+.chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 140px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.legend-dot.systolic {
+  background-color: #E66FD2;
+}
+
+.legend-dot.diastolic {
+  background-color: #8C6FE6;
+}
+
+.bp-value {
+  margin-left: 22px;
+}
+
+.bp-value .value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.bp-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1024px) {
+  .chart-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .chart-legend {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
